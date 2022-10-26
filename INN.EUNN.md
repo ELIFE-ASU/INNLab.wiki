@@ -1,6 +1,6 @@
 # CLASS `INN.EUNN(dim, deepth=None, complex_space=False, method='tunable')` [[source]](https://github.com/ELIFE-ASU/INNLab/blob/a41288b40ed71bbbbd1a431cfd20efbadf81aa86/INN/EUNN/eunn.py#L79)
 
-The Tunable Efficient Unitary Neural Network (EUNN) Layer. This is a parametrization of unitary matrices.
+Unitary linear transformation layer, using the *Efficient Unitary Neural Network* (EUNN) method.
 
 > Reference: Jing, L., Shen, Y., Dubček, T., Peurifoy, J., Skirlo, S., LeCun, Y., Tegmark, M., & Soljačić, M. (2017). Tunable Efficient Unitary Neural Networks (EUNN) and their application to RNNs. *ArXiv:1612.05231* [Cs, Stat]. http://arxiv.org/abs/1612.05231
 
