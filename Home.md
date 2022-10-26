@@ -9,17 +9,17 @@ INNLab has similar structure and format as [PyTorch](https://pytorch.org/docs/st
 ## INNLab API
 
 * INN layers
-  * [[INN.Nonlinear]]
   * [[INN.Linear]]
+  * [[INN.EUNN]]
+  * [[INN.Nonlinear]]
   * [[INN.Conv1d]]
   * [[INN.Conv2d]]
+  * [[INN.BatchNorm1d]]
+  * [[INN.BatchNorm2d]]
   * [[INN.Reshape]]
   * [[INN.PixelShuffle1d]]
   * [[INN.PixelShuffle2d]]
   * [[INN.ResizeFeatures]]
-  * [[INN.EUNN]]
-  * [[INN.BatchNorm1d]]
-  * [[INN.BatchNorm2d]]
 * Kernel layers
   * [[INN.NoiseKernel]]
 * Containers
