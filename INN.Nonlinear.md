@@ -30,5 +30,16 @@ A nonlinear INN layer for one-dimensional vector transformations.
 * `mem_efficient`: Using memory-efficient back-propagation if it is `True`;
 * `est_steps`: Number of iterations for estimating gradients and Jacobians
   
-  
+
+## Methods
+
+### `forward(x, log_p0=0, log_det_J_=0)`
+
+Compute the transformed input `y`. If `compute_p=True`, return `y`, `log_p0`, `logdet`.
+
+The `logdet` term is the log-determinate of the Jacobian matrix. This is essential for controlling the distribution of output.
+
+## `inverse(y, **args)`
+
+Compute the inverse of `y`. The `**args` here is a placeholder for consistent format.
   
