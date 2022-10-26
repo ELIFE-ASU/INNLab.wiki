@@ -20,3 +20,5 @@ INNLab has similar structure and format as [PyTorch](https://pytorch.org/docs/st
   * [[INN.EUNN]]
 * Kernel layers
   * [[INN.NoiseKernel]]
+* Containers
+  * [[INN.Sequential]]
