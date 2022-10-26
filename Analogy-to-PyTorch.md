@@ -1,5 +1,3 @@
-# Analogy to PyTorch
-
 ## Container
 
 | Module     | PyTorch                   | INNLab                     |
