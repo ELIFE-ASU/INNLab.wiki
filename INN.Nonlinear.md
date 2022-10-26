@@ -39,7 +39,37 @@ Compute the transformed input `y`. If `compute_p=True`, return `y`, `log_p0`, `l
 
 The `logdet` term is the log-determinate of the Jacobian matrix. This is essential for controlling the distribution of output.
 
-## `inverse(y, **args)`
+### `inverse(y, **args)`
 
 Compute the inverse of `y`. The `**args` here is a placeholder for consistent format.
+
+## Examples
+
+```python
+import torch
+import INN
+
+model = INN.Nonlinear(dim=4, method='RealNVP')
+x = torch.Tensor([[1, 2, 3, 4], [5, 6, 7, 8]])
+
+# Forward pass
+y, log_p, log_det = model(x)
+
+# Inverse pass
+x_recon = model.inverse(y)
+```
+
+The outputs are:
+
+```
+# y
+
+tensor([[0.9963, 2.0015, 3.0014, 3.9964],
+        [4.9938, 6.0042, 7.0035, 7.9923]], grad_fn=<AddBackward0>)
+
+# x_recon
+
+tensor([[1.0000, 2.0000, 3.0000, 4.0000],
+        [5.0000, 6.0000, 7.0000, 8.0000]], grad_fn=<AddBackward0>)
+```
   
