@@ -5,3 +5,18 @@ INNLab is an invertible neural network (INN) library for easier implementation o
 INNLab has similar structure and format as [PyTorch](https://pytorch.org/docs/stable/index.html), which makes it easier to getting start with.
 
 * [[Analogy to PyTorch]]
+
+## INNLab API
+
+* INN layers
+  * [[INN.Nonlinear]]
+  * [[INN.Linear]]
+  * [[INN.Conv1d]]
+  * [[INN.Conv2d]]
+  * [[INN.Reshape]]
+  * [[INN.PixelShuffle2d]]
+  * [[INN.PixelShuffle1d]]
+  * [[INN.ResizeFeatures]]
+  * [[INN.EUNN]]
+* Kernel layers
+  * [[INN.NoiseKernel]]
