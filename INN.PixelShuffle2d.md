@@ -1,6 +1,6 @@
 # CLASS `INN.PixelShuffle2d(r)`
 
-Invertible version of 1-d pixel shuffle. It will turn [N, C, H*r, W*r] to shape [N, C*r*r, H, W], or vise versa.
+Invertible version of 2-d pixel shuffle. It will turn `[N, C, H*r, W*r]` to shape `[N, C*r*r, H, W]`, or vise versa.
 
 * `r`: size of pixel shuffle block size
 
