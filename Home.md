@@ -9,7 +9,8 @@ INNLab has similar structure and format as [PyTorch](https://pytorch.org/docs/st
 ## INNLab API
 
 * INN layers
-  * [[INN.Linear]]
+  * [[INN.Linear1d]]
+  * [[INN.Linear2d]]
   * [[INN.EUNN]]
   * [[INN.Nonlinear]]
   * [[INN.Conv1d]]
