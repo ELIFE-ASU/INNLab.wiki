@@ -1,6 +1,6 @@
 # CLASS `INN.ResizeFeatures(feature_in, feature_out, dist='normal')` [[source]](https://github.com/ELIFE-ASU/INNLab/blob/a41288b40ed71bbbbd1a431cfd20efbadf81aa86/INN/INN.py#L87)
 
-Resize the features of input, for n-d input, include linear or multi-channel inputs.
+Resize the features of input, for n-d input, include linear or multi-channel inputs. This will turn `[N, feature_in, *]` to `[N, feature_out, *]` by abandoning `feature_in - feature_out` dimensions. The inverse process will fill the `feature_in - feature_out` dimensions from `dist` distribution.
 
 * `feature_in`: input feature dimension
 * `feature_out`: output feature dimension. `feature_out < feature_in`. This layer will abandon some number of features so we can resize the inputs.
