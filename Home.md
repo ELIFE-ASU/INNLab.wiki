@@ -27,3 +27,7 @@ INNLab has similar structure and format as [PyTorch](https://pytorch.org/docs/st
   * [[INN.NoiseKernel]]
 * Containers
   * [[INN.Sequential]]
+* Distributions
+  * [[INN.utilities.NormalDistribution]]
+  * [[INN.utilities.LaplaceDistribution]]
+  * [[INN.INNAbstract.Distribution]]
